@@ -1,0 +1,11 @@
+Model: random_forest
+ROC AUC: 0.5454505965481292
+
+              precision    recall  f1-score   support
+
+           0      0.182     0.157     0.169        89
+           1      0.905     0.919     0.912       776
+
+    accuracy                          0.840       865
+   macro avg      0.543     0.538     0.540       865
+weighted avg      0.830     0.840     0.835       865
