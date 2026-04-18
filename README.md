@@ -56,8 +56,6 @@ Example plot:
 
 Example of feature importances:
 
-![Feature Importances](reports/figures/feature_importances.png)
-
 ---
 
 ## Tech Stack
