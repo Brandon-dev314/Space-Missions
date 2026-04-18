@@ -1,66 +1,66 @@
-# 🚀 Análisis y Predicción de Éxito en Lanzamientos Espaciales
+# Space Launch Success Analysis and Prediction
 
-Este proyecto realiza un **análisis exploratorio de datos (EDA)** y un **modelo predictivo** sobre el dataset `Space_Corrected.csv`, que contiene información histórica de lanzamientos espaciales desde 1957 hasta la actualidad.
+This project performs **exploratory data analysis (EDA)** and builds a **predictive model** on the `Space_Corrected.csv` dataset, which contains historical information about space launches from 1957 to the present.
 
-## 📂 Contenido del Proyecto
+## Project Structure
 
 - **data/**
-  - `Space_Corrected.csv` → Dataset original.
-  - `processed/` → Datos procesados (`X_train`, `X_test`, `y_train`, `y_test`).
+  - `Space_Corrected.csv` → Original dataset.
+  - `processed/` → Processed data (`X_train`, `X_test`, `y_train`, `y_test`).
 - **notebooks/**
-  - `EDA_Space_Launches.ipynb` → Análisis exploratorio con visualizaciones.
+  - `EDA_Space_Launches.ipynb` → Exploratory analysis with visualizations.
 - **src/**
-  - `preprocess.py` → Limpieza y preparación de datos.
-  - `train_model.py` → Entrenamiento y evaluación de modelos.
+  - `preprocess.py` → Data cleaning and preparation.
+  - `train_model.py` → Model training and evaluation.
 - **reports/**
-  - `figures/` → Gráficos generados durante el análisis.
+  - `figures/` → Plots generated during the analysis.
 - **models/**
-  - Modelos entrenados (`.joblib`).
+  - Trained models (`.joblib`).
 
 ---
 
-## 🎯 Objetivos
+## Goals
 
-1. Explorar y limpiar el dataset.
-2. Analizar la evolución de los lanzamientos a lo largo de la historia.
-3. Identificar los países y compañías más activos.
-4. Calcular tasas de éxito por año y por agencia.
-5. Entrenar un modelo de Machine Learning para predecir si un lanzamiento será exitoso.
+1. Explore and clean the dataset.
+2. Analyze the evolution of launches throughout history.
+3. Identify the most active countries and companies.
+4. Compute success rates by year and by agency.
+5. Train a Machine Learning model to predict whether a launch will be successful.
 
 ---
 
-## 📊 Análisis Exploratorio (EDA)
+## Exploratory Data Analysis (EDA)
 
-Incluye:
-- Conteo de lanzamientos por año.
-- Tasa de éxito por año.
-- Ranking de compañías por número de lanzamientos.
-- Tasa de éxito por compañía y país.
-- Distribución de misiones por tipo y agencia.
+Includes:
+- Launch count per year.
+- Success rate per year.
+- Ranking of companies by number of launches.
+- Success rate by company and country.
+- Distribution of missions by type and agency.
 
-Ejemplo de gráfico:
+Example plot:
 
 ![Success Rate by Year](reports/figures/success_rate_by_year.png)
 
 ---
 
-## 🤖 Modelado
+## Modeling
 
-- **Modelos probados:**
-  - Regresión Logística
+- **Models tested:**
+  - Logistic Regression
   - Random Forest
-- **Métricas:**
+- **Metrics:**
   - ROC AUC
   - Accuracy
-  - Matriz de confusión
+  - Confusion matrix
 
-Ejemplo de importancia de variables:
+Example of feature importances:
 
 ![Feature Importances](reports/figures/feature_importances.png)
 
 ---
 
-## 🛠️ Tecnologías Utilizadas
+## Tech Stack
 
 - Python 3.x
 - Pandas, NumPy
@@ -69,5 +69,3 @@ Ejemplo de importancia de variables:
 - Joblib
 
 ---
-
-
